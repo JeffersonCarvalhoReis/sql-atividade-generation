@@ -3,7 +3,7 @@ CREATE DATABASE db_escola;
 USE db_escola;
 
 CREATE TABLE tb_alunos (
-	id BIGINT KEY AUTO_INCREMENT,
+	id BIGINT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(255) NOT NULL,
     nota DECIMAL(3,1),
     turma VARCHAR(255),

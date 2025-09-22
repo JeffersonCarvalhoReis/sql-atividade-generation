@@ -3,9 +3,9 @@ CREATE DATABASE db_comercio;
 USE db_comercio;
 
 CREATE TABLE tb_produtos (
-	id BIGINT KEY AUTO_INCREMENT,
+	id BIGINT PRIMARY KEY AUTO_INCREMENT,
     descricao VARCHAR(255) NOT NULL,
-    preco DECIMAL(6.2),
+    preco DECIMAL(6,2),
     categoria VARCHAR(255),
     quantidade int
 );

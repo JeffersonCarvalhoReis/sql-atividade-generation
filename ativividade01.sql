@@ -3,9 +3,9 @@ CREATE DATABASE db_empresa;
 USE db_empresa;
 
 CREATE TABLE tb_colaboradores (
-	id BIGINT KEY AUTO_INCREMENT,
+	id BIGINT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(255) NOT NULL,
-    salario DECIMAL(6.2),
+    salario DECIMAL(6,2),
     cpf VARCHAR(255),
     setor VARCHAR(255)
 );
